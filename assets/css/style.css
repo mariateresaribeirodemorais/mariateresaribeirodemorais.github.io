@@ -118,7 +118,7 @@ h1, h2, h3 { letter-spacing: -0.02em; line-height: 1.15; text-wrap: balance; }
 .sobre { padding-block: 120px; background: var(--papel); margin-top: -27px; padding-top: 147px; }
 .servicos { z-index: 1; }
 .sobre .titulo { padding-left: 26px; }
-.sobre-grade { display: grid; grid-template-columns: 412px 400px; justify-content: center; align-items: center; gap: 64px; margin-top: 80px; }
+.sobre-grade { display: grid; grid-template-columns: minmax(0, 412px) minmax(0, 400px); justify-content: center; align-items: center; gap: 64px; margin-top: 80px; }
 .sobre-grade h3 { margin-bottom: 24px; font-size: 2.25rem; font-weight: 700; }
 .sobre-grade p { color: var(--tinta-suave); font-weight: 500; }
 
@@ -159,7 +159,7 @@ h1, h2, h3 { letter-spacing: -0.02em; line-height: 1.15; text-wrap: balance; }
 .contato::before, .contato::after { content: ""; position: absolute; }
 .contato::before { left: -119px; bottom: -138px; width: 250px; height: 250px; border-radius: 50%; background: #d9d9d9; }
 .contato::after { right: -69px; top: 0; width: 206px; height: 136px; background: url("../img/site/forma-contato.svg") no-repeat; }
-.contato-conteudo { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr minmax(0, 574px); max-width: 1280px; min-height: 735px; margin-inline: auto; padding-left: var(--borda); }
+.contato-conteudo { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(400px, 1fr) minmax(0, 574px); max-width: 1280px; min-height: 735px; margin-inline: auto; padding-left: var(--borda); }
 .contato-texto { padding-block: 80px 140px; }
 .contato h2 { font-size: clamp(2.5rem, 5.5vw, 4.375rem); font-weight: 700; letter-spacing: -0.025em; line-height: 1.1; }
 .contato h2 span { display: block; color: #c69fcd; }
@@ -263,7 +263,7 @@ h1, h2, h3 { letter-spacing: -0.02em; line-height: 1.15; text-wrap: balance; }
 .visor button[hidden] { display: none; }
 
 /* ---------- Telas menores ---------- */
-@media (max-width: 1120px) {
+@media (max-width: 1240px) {
   .habilidades .largura { min-height: 0; padding-bottom: 0; }
   .habilidades-foto { position: relative; right: auto; width: min(587px, 100%); height: auto; aspect-ratio: 587 / 783; margin: 24px auto 0; }
   .habilidades-foto img:first-child { left: 5.6%; top: 2.6%; width: 97.4%; }
@@ -305,6 +305,7 @@ h1, h2, h3 { letter-spacing: -0.02em; line-height: 1.15; text-wrap: balance; }
   .habilidades-lista li { gap: 14px; }
   .habilidades-lista h3 { font-size: 1.625rem; }
   .contato-texto { padding-top: 64px; }
+  .contato::after { right: -60px; transform: scale(0.6); transform-origin: top right; }
   .contato-texto > p, .contato-lista { margin-left: 0; }
   .contato-lista { font-size: 1.25rem; }
   .contexto h2 { font-size: 1.75rem; }
